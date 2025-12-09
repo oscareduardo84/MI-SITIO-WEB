@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Sitio Web - Santander</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-success">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Malaga - Santander</a>
+
+            <div class="navbar-nav ms-auto">
+                <a class="btn btn-light btn-sm me-2" href="index.html">Inicio</a>
+                <!-- REDIRECCIONA A LA OTRA PÁGINA -->
+                <a class="btn btn-outline-light btn-sm" href="sitios-turisticos.html">Sitios Turísticos</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- CAROUSEL -->
+    <div id="carouselMalaga" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000">
+        
+        <!-- Indicadores -->
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselMalaga" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Iglesia"></button>
+            <button type="button" data-bs-target="#carouselMalaga" data-bs-slide-to="1" aria-label="Laguna"></button>
+            <button type="button" data-bs-target="#carouselMalaga" data-bs-slide-to="2" aria-label="Peña del cabro"></button>
+            <button type="button" data-bs-target="#carouselMalaga" data-bs-slide-to="3" aria-label="Virgen"></button>
+        </div>
+
+        <!-- Imágenes -->
+        <div class="carousel-inner">
+            <!-- 1: Iglesia -->
+            <div class="carousel-item active">
+                <img src="assets/Imagenes/Iglesia.jpg" class="d-block w-100" alt="Iglesia">
+                <div class="carousel-caption d-none d-md-block">
+                    <h5>Iglesia</h5>
+                    <p>Iglesia principal de Málaga, Santander.</p>
+                </div>
+            </div>
+
+            <!-- 2: Laguna -->
+            <div class="carousel-item">
+                <img src="assets/Imagenes/Laguna.jpg" class="d-block w-100" alt="Laguna">
+                <div class="carousel-caption d-none d-md-block">
+                    <h5>Laguna</h5>
+                    <p>Hermosa laguna rumbo a la Peña del Cabro.</p>
+                </div>
+            </div>
+
+            <!-- 3: Peña del cabro -->
+            <div class="carousel-item">
+                <img src="assets/Imagenes/Peña del cabro.jpg" class="d-block w-100" alt="Peña del cabro">
+                <div class="carousel-caption d-none d-md-block">
+                    <h5>Peña del cabro</h5>
+                    <p>Atractivo mirador.</p>
+                </div>
+            </div>
+
+            <!-- 4: Virgen -->
+            <div class="carousel-item">
+                <img src="assets/Imagenes/Virgen.jpg" class="d-block w-100" alt="Virgen">
+                <div class="carousel-caption d-none d-md-block">
+                    <h5>Virgen</h5>
+                    <p>Monumento religioso y mirador turístico.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Controles -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselMalaga" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Anterior</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselMalaga" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Siguiente</span>
+        </button>
+
+    </div>
+
+       <!-- SECCIÓN SOBRE MÁLAGA -->
+    <section class="container my-5">
+        <div class="row align-items-start">
+            <!-- Columna de texto: abajo a la izquierda -->
+            <div class="col-md-7">
+                <h2 class="mb-3 text-center"> Historia Málaga Santander</h2>
+
+                <p>
+                    Málaga, Santander, es la capital de la provincia de García Rovira en el oriente de Colombia 
+                    y es conocida como la “Reina de García Rovira”. Es un municipio que encanta por sus paisajes 
+                    de montaña, sus climas diversos (páramo, templado y cálido) y una marcada tradición cultural 
+                    y gastronómica que la convierten en un referente de la región.
+                </p>
+
+                <p>
+                    Se ubica al suroriente de Santander, sobre la Troncal Central del Norte, a unos 120 kilómetros 
+                    de Bucaramanga, en plena Cordillera Oriental a más de 2.200 metros sobre el nivel del mar. 
+                    Esta localización le da una gran variedad de ecosistemas de alta montaña y vistas panorámicas 
+                    hacia el macizo andino y el páramo del Almorzadero.
+                </p>
+
+                <p>
+                    Históricamente, Málaga nació como centro administrativo y comercial para los pueblos de García Rovira. 
+                    Su nombre recuerda a la ciudad española de Málaga y sus orígenes se relacionan con antiguos asentamientos 
+                    indígenas, con huellas aún visibles en lugares como la Peña del Cabro y otros miradores naturales.
+                </p>
+
+                <p>
+                    La economía local combina comercio, servicios, agricultura y ganadería, además de un turismo creciente 
+                    apoyado en la artesanía, la gastronomía y las fiestas tradicionales. Platos como la arepa santandereana, 
+                    el mute, la carne oreada y el cabro con pepitoria hacen parte de la identidad culinaria malagueña.
+                </p>
+
+                <p>
+                    Entre sus atractivos se destacan el parque principal, la Catedral de la Inmaculada Concepción, los miradores 
+                    y caminos rurales que permiten disfrutar de la naturaleza. Aunque la vía de acceso desde Bucaramanga puede 
+                    ser exigente, los paisajes y la calidez de su gente hacen que la experiencia valga la pena.
+                </p>
+            </div>
+
+            <!-- Columna de imagen: abajo a la derecha -->
+            <div class="col-md-5 mt-4 mt-md-0 text-center">
+                <img src="assets/Imagenes/Parque_institucional_garcia_rovira-fotor-enhance-20251209223557.jpg"
+                     class="img-fluid rounded shadow"
+                     alt="Parque principal de Málaga, Santander">
+            </div>
+        </div>
+    </section>
+
+    <!-- JS de Bootstrap -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
